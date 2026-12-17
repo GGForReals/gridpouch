@@ -22,7 +22,10 @@
     .faq details + p { margin-top:18px }
     .trust { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px }
     .trust .badge { background:#e9f4ef; color:#1a6e4c }
-    @media(max-width:760px){ .site-nav { align-items:flex-start } .site-nav .badge { margin-left:0 } header .brand { font-size:20px } }
+    .site-links { display:flex; gap:8px 15px; flex-wrap:wrap; margin-left:auto }
+    .site-links a { font-size:13px; color:var(--muted); text-decoration:none }
+    .site-links a:hover { color:var(--primary); text-decoration:underline }
+    @media(max-width:760px){ .site-nav { align-items:flex-start; flex-wrap:wrap } .site-nav .badge { margin-left:0 } .site-links { width:100%; margin-left:0 } header .brand { font-size:20px } }
     :root {
   color-scheme: light;
   font: 15px/1.45 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
@@ -108,13 +111,13 @@ textarea { resize: vertical }
     }
   </style>
 
-  <link rel="canonical" href="https://ggforreals.github.io/gridpouch">
+  <link rel="canonical" href="https://ggforreals.github.io/gridpouch/">
   <meta name="theme-color" content="#5840d6">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free Etsy ZIP Planner | GridPouch">
   <meta property="og:description" content="Group a digital art bundle into Etsy-sized ZIPs. Runs locally in your browser; no upload, account or installation.">
   <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GridPouch Free ZIP Planner","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"A browser tool that groups digital artwork by file size for Etsy digital download ZIPs.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://ggforreals.github.io/gridpouch","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"GridPouch"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GridPouch Free ZIP Planner","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"A browser tool that groups digital artwork by file size for Etsy digital download ZIPs.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://ggforreals.github.io/gridpouch/","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"GridPouch"}}</script>
 </head>
 <body>
   <header><nav class="site-nav" aria-label="Main navigation"><span class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
@@ -123,7 +126,7 @@ textarea { resize: vertical }
   <circle cx="26.8" cy="13.2" r="5.3" fill="#FFBD74"/>
   <path d="M8 21h10v11A10 10 0 0 1 8 22ZM21 21h11v2a9 9 0 0 1-9 9h-2Z" fill="#fff"/>
 </svg>
-GridPouch</span><span class="badge">Free · no upload · no account</span></nav></header>
+GridPouch</span><a href="./etsy-file-limit-guide.html" class="badge">Etsy limits</a><div class="site-links"><a href="./etsy-zip-packing-guide.html">ZIP packing</a><a href="./digital-product-preview-guide.html">Listing images</a><a href="./">Planner</a></div></nav></header>
   <main>
   <section class="intro-copy">
     <h1>Free Etsy ZIP planner — see whether your art pack will fit.</h1>
